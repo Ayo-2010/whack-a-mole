@@ -2,6 +2,14 @@
 
 A 30 second arcade game. Moles pop out of nine holes and speed up as the clock runs down.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - 30 second rounds with a live score and countdown
